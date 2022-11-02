@@ -51,7 +51,7 @@ Pour chaque application, il y a les fichiers suivant :
 * settings.yml : configuration de l'application, également accessible via sudo yunohost app setting appname settingname
 
 # Architecture yunohost
-![image](uploads/b7b297f458041c5e1d2be83f9330d43f/image.png)
+![image](https://user-images.githubusercontent.com/57456550/199595573-18644f09-4c4e-4b5a-bdea-86b48218433c.png)
 
 De façon `très` simplifiée :  le navigateur -> nginx <- (serveur web) <- runtime (php, python, node.js,…) <- app
 
