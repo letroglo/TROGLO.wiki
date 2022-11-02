@@ -1,6 +1,6 @@
 # Mise à niveau du serveur
 ```bash
-sudo apt-get update && sudo apt-get dist-upgrade
+sudo apt -y update && sudo apt -y full-upgrade
 ```
 
 # Commandes YUNOHOST
